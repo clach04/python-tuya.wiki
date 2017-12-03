@@ -8,7 +8,11 @@ Dumping ground for things related to devices and software:
       * https://bitbucket.org/xoseperez/espurna/pull-requests/36/add-support-for-xenon-sm-pw702u-wifi-smart/diff support for Xenon_SM-PW701U
   * https://fccid.io/2AJ5F-SM-PW701U/Letter/Model-Differences-Description-3200194/ is documentation from Xenon to the FCC declaring "models SM-PW701U, SM-PW702, SM-SW801, SM-SW102, SM-S0301, SM-PZ701, SM-PZ702, SW-SZ801, SM-SZ202, and SM-SZ301 contain identical circuitry". NOTE SM-S0301-US may well have the same circuitry (I've not taken a device apart to confirm) but it does have a slightly different payload/protocol compared with SM-PW701U (due to different switches).
 
-## Protocol information
+## Random details
+
+When removing a device from Jinvoo Smart App and then re-adding it, the localkey *changes*.
+
+### Protocol information
 
 For single switch devices like SM-PW701U, the status json content looks like:
 
