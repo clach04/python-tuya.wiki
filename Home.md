@@ -14,7 +14,12 @@ Dumping ground for things related to devices and software:
 
 When removing a device from Jinvoo Smart App and then re-adding it, the localkey *changes*.
 
-The devices registerd with DHCP with the name ESP_last_three_bytes_of_mac.
+The devices register with DHCP with the name ESP_last_three_bytes_of_mac.
+
+Looking at the FCC internal photos confirms its an ESP8266MOD device (see
+https://apps.fcc.gov/oetcf/eas/reports/ViewExhibitReport.cfm?mode=Exhibits&RequestTimeout=500&calledFromFrame=Y&application_id=6pPi3ddGo42B1Wg9IxSXTw%3D%3D&fcc_id=2AJ5F-SM-PW701U and then click on "Internal Photos").
+
+Device spreadsheet https://docs.google.com/spreadsheets/d/1zMh_r9fq6Dw-pQQcjpleUle0Yj45VVUC3lbm0Js32Rw/edit?usp=sharing - list of devices and start of devid to see if this can be used to identify device types.
 
 ### Protocol information
 
