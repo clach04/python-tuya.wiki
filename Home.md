@@ -4,6 +4,9 @@ Dumping ground for things related to devices and software:
 
   * Need to determine device id and key? Check out https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md - NOTE this is significantly easier under Android
   * Need to use Jinvoo Smart App to register device, https://play.google.com/store/apps/details?id=com.xenon.jinvoo - see note on "determine device id and key" above
+      * Registering device has two modes:
+          * default (blue LED flashes 2 times every 2 secs), not sure but suspect device is looking for a specific named WiFi SSID with a password technique used by other devices, e.g. https://github.com/arendst/Sonoff-Tasmota/wiki/SonOTA---Espressif2Arduino---Tasmota-without-compiling - press power switch for 6 secs to enter/switch registration modes
+          * HostAP mode (blue LED flashes 1 time every 2 secs), device will act as a WiFi AP (SSID "SMartLife xxx"), which phone then connects to (not sure what happens after that, presumably the same as for default, probably communication over port 6668
   * https://github.com/codetheweb/tuyapi/issues/5 information on some of the protocol that is not yet implemented as code
   * https://wikidevi.com/wiki/Xenon_SM-PW701U device that this project can control (works on 110V and 240V)
   * https://bitbucket.org/xoseperez/espurna/overview replacement firmware for ESP8266 based smart devices/switches
