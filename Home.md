@@ -22,5 +22,6 @@ dps.2 appears to be a timer specified in seconds. This reports the timeout that 
 dps.1 and dps.2 can be set.
 Setting dps.2 will change the state from the current state that many seconds later (i.e. if OFF, it will be turn on and vice-versa).
 
+For multi switch devices like SM-S0301-US (4 separate AC switch controls and 1 for USB), the status json content looks like:
 
-
+    {"devId":"DEVICE_ID","dps":{"1":true,"2":false,"3":false,"4":false,"5":true,"6":0}}
