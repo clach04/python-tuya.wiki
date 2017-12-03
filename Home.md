@@ -2,6 +2,7 @@ Welcome to the python-tuya wiki!
 
 Dumping ground for things related to devices and software:
 
+  * Need to determine device id and key? Check out https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md - NOTE this is significantly easier under Android
   * https://github.com/codetheweb/tuyapi/issues/5 information on some of the protocol that is not yet implemented as code
   * https://wikidevi.com/wiki/Xenon_SM-PW701U device that this project can control (works on 110V and 240V)
   * https://bitbucket.org/xoseperez/espurna/overview replacement firmware for ESP8266 based smart devices/switches
@@ -14,6 +15,8 @@ When removing a device from Jinvoo Smart App and then re-adding it, the localkey
 
 ### Protocol information
 
+#### SM-PW701U
+
 For single switch devices like SM-PW701U, the status json content looks like:
 
     {"devId":"DEVICE_ID","dps":{"1":false,"2":0}}
@@ -25,6 +28,8 @@ dps.2 appears to be a timer specified in seconds. This reports the timeout that 
 
 dps.1 and dps.2 can be set.
 Setting dps.2 will change the state from the current state that many seconds later (i.e. if OFF, it will be turn on and vice-versa).
+
+#### SM-S0301-US
 
 For multi switch devices like SM-S0301-US (4 separate AC switch controls and 1 for USB), the status json content looks like:
 
