@@ -30,4 +30,6 @@ For multi switch devices like SM-S0301-US (4 separate AC switch controls and 1 f
 
     {"devId":"DEVICE_ID","dps":{"1":true,"2":false,"3":false,"4":false,"5":true,"6":0}}
 
+dps.5 is the USB control.
+
 NOTE dps.6 looks like a timer BUT it does not respond, setting to a value (when everything is OFF) results in nothing happening.
