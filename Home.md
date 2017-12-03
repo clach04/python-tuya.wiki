@@ -3,6 +3,7 @@ Welcome to the python-tuya wiki!
 Dumping ground for things related to devices and software:
 
   * Need to determine device id and key? Check out https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md - NOTE this is significantly easier under Android
+  * Need to use Jinvoo Smart App to register device, https://play.google.com/store/apps/details?id=com.xenon.jinvoo - see note on "determine device id and key" above
   * https://github.com/codetheweb/tuyapi/issues/5 information on some of the protocol that is not yet implemented as code
   * https://wikidevi.com/wiki/Xenon_SM-PW701U device that this project can control (works on 110V and 240V)
   * https://bitbucket.org/xoseperez/espurna/overview replacement firmware for ESP8266 based smart devices/switches
@@ -12,6 +13,8 @@ Dumping ground for things related to devices and software:
 ## Random details
 
 When removing a device from Jinvoo Smart App and then re-adding it, the localkey *changes*.
+
+The devices registerd with DHCP with the name ESP_last_three_bytes_of_mac.
 
 ### Protocol information
 
