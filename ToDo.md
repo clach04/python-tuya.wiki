@@ -6,6 +6,7 @@
 
 ## Features
 
+  * Document timer support
   * Remove need for UID https://github.com/codetheweb/tuyapi/issues/5 / https://github.com/codetheweb/tuyapi/pull/11
   * Discovery support - see https://github.com/codetheweb/tuyapi/issues/5
 
