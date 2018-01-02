@@ -2,6 +2,7 @@ Welcome to the python-tuya wiki!
 
 Dumping ground for things related to devices and software:
 
+  * Home Assistant support - see https://github.com/home-assistant/home-assistant/pull/11000
   * Need to determine device id and key? Check out https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md - NOTE this is significantly easier under Android. Also see https://github.com/Marcus-L/m4rcus.TuyaCore and using adb
   * Need to use Jinvoo Smart App to register device, https://play.google.com/store/apps/details?id=com.xenon.jinvoo - see note on "determine device id and key" above
       * Registering device has two modes:
