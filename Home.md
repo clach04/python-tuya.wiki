@@ -3,7 +3,9 @@ Welcome to the python-tuya wiki!
 Dumping ground for things related to devices and software:
 
   * Home Assistant support - see https://github.com/home-assistant/home-assistant/pull/11000
-  * Need to determine device id and key? Check out https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md - NOTE this is significantly easier under Android. Also see https://github.com/Marcus-L/m4rcus.TuyaCore and using adb (NOTE as yet untested with Jinvoo Smart https://play.google.com/store/apps/details?id=com.xenon.jinvoo&hl=en v1.0.3)
+  * Need to determine device id and key? Check out https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md - NOTE this is significantly easier under Android.
+      * Also see https://github.com/Marcus-L/m4rcus.TuyaCore#retrieving-tuya-plug-id-and-localkey-values and using adb to trace "Tuya Smart Life".
+      * The Jinvoo Smart app (https://play.google.com/store/apps/details?id=com.xenon.jinvoo v1.0.3) can also be traced with adb (or logcat tools like https://play.google.com/store/apps/details?id=rs.pedjaapps.alogcatroot.app on device) but the search string to look for is `D/Business ggg`.
   * Need to use Jinvoo Smart App to register device, https://play.google.com/store/apps/details?id=com.xenon.jinvoo - see note on "determine device id and key" above
       * Registering device has two modes:
           * default (blue LED flashes 2 times every 2 secs), not sure but suspect device is looking for a specific named WiFi SSID with a password technique used by other devices, e.g. https://github.com/arendst/Sonoff-Tasmota/wiki/SonOTA---Espressif2Arduino---Tasmota-without-compiling - press power switch for 6 secs to enter/switch registration modes
