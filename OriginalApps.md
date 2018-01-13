@@ -10,3 +10,7 @@ Alphabetical order:
   * (Tuya) Smart Life app (https://play.google.com/store/apps/details?id=com.tuya.smartlife)
   * Tuya Smart app (https://play.google.com/store/apps/details?id=com.tuya.smart)
 
+## API/SDK
+
+There is an official API/SDK - this requires a developer key. https://github.com/TuyaInc
+
