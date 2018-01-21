@@ -151,3 +151,121 @@ Unknown device:
             }
         ]
     }
+
+## SKYROKU SM-PW701U
+
+Single Switch (110v and 220v):
+
+    [
+    {
+        "code": "switch_on", 
+        "name": "\u5f00\u5173", 
+        "iconname": "icon-dp_power2", 
+        "mode": "rw", 
+        "property": {
+            "type": "bool"
+        }, 
+        "type": "obj", 
+        "id": 1, 
+        "desc": ""
+    }, 
+    {
+        "code": "countdown", 
+        "name": "\u5012\u8ba1\u65f6", 
+        "iconname": "icon-dp_time", 
+        "passive": True, 
+        "mode": "rw", 
+        "property": {
+            "scale": 0, 
+            "min": 0, 
+            "max": 86400, 
+            "step": 1, 
+            "type": "value", 
+            "unit": "\u79d2"
+        }, 
+        "type": "obj", 
+        "id": 2, 
+        "desc": ""
+    }
+    ]
+
+## Wuudi SM-S0301-US
+
+4 AC switches 1 USB switch (note usb switch controls 4 USB ports) - 110v:
+
+    [
+    {
+        "code": "switch_s1", 
+        "name": "\u5f00\u5173s1", 
+        "mode": "rw", 
+        "property": {
+            "type": "bool"
+        }, 
+        "type": "obj", 
+        "id": 1, 
+        "desc": ""
+    }, 
+    {
+        "code": "switch_s2", 
+        "name": "\u5f00\u5173s2", 
+        "mode": "rw", 
+        "property": {
+            "type": "bool"
+        }, 
+        "type": "obj", 
+        "id": 2, 
+        "desc": ""
+    }, 
+    {
+        "code": "switch_s3", 
+        "name": "\u5f00\u5173s3", 
+        "mode": "rw", 
+        "property": {
+            "type": "bool"
+        }, 
+        "type": "obj", 
+        "id": 3, 
+        "desc": ""
+    }, 
+    {
+        "code": "switch_s4", 
+        "name": "\u5f00\u5173s4", 
+        "mode": "rw", 
+        "property": {
+            "type": "bool"
+        }, 
+        "type": "obj", 
+        "id": 4, 
+        "desc": ""
+    }, 
+    {
+        "code": "switch_usb", 
+        "name": "\u5f00\u5173usb", 
+        "mode": "rw", 
+        "property": {
+            "type": "bool"
+        }, 
+        "type": "obj", 
+        "id": 5, 
+        "desc": ""
+    }, 
+    {
+        "code": "switch_all", 
+        "name": "\u5168\u90e8\u5f00\u5173\u63a7\u5236", 
+        "mode": "rw", 
+        "property": {
+            "scale": 0, 
+            "min": 0, 
+            "max": 1, 
+            "step": 1, 
+            "type": "value", 
+            "unit": "m"
+        }, 
+        "type": "obj", 
+        "id": 6, 
+        "desc": ""
+    }
+    ]
+
+
+
