@@ -8,6 +8,9 @@ or:
 
     json.dumps(schema, indent=4, sort_keys=True, ensure_ascii=False)
 
+
+For non-Chinese readers, https://translate.google.com/ is great for determining what some items are.
+
 ## RGB Bulb
 
 Unknown device:
