@@ -2,7 +2,7 @@ A collection of schemas showing different ids and parameter.
 
 If you add any entries, please pretty print the entries to be indented and sorted on key. E.g. in Python:
 
-    json.dumps(schema, indent=4, sort_keys=True)
+    json.dumps(schema, indent=4, sort_keys=True)  # note probably will escape non-ascii characters
 
 ## RGB Bulb
 
@@ -16,7 +16,7 @@ Unknown device:
                 "iconname": "icon-dp_power", 
                 "id": 1, 
                 "mode": "rw", 
-                "name": "??", 
+                "name": "\u5f00\u5173", 
                 "property": {
                     "type": "bool"
                 }, 
@@ -28,7 +28,7 @@ Unknown device:
                 "iconname": "icon-dp_mode", 
                 "id": 2, 
                 "mode": "rw", 
-                "name": "????", 
+                "name": "\u5de5\u4f5c\u6a21\u5f0f", 
                 "property": {
                     "range": [
                         "white", 
@@ -49,7 +49,7 @@ Unknown device:
                 "iconname": "icon-dp_sun", 
                 "id": 3, 
                 "mode": "rw", 
-                "name": "???", 
+                "name": "\u4eae\u5ea6\u503c", 
                 "property": {
                     "max": 255, 
                     "min": 25, 
@@ -66,7 +66,7 @@ Unknown device:
                 "iconname": "icon-dp_light", 
                 "id": 4, 
                 "mode": "rw", 
-                "name": "???", 
+                "name": "\u51b7\u6696\u503c", 
                 "property": {
                     "max": 255, 
                     "min": 0, 
@@ -82,7 +82,7 @@ Unknown device:
                 "desc": "rgbhsv", 
                 "id": 5, 
                 "mode": "rw", 
-                "name": "?????", 
+                "name": "\u5f69\u5149\u6a21\u5f0f\u6570", 
                 "property": {
                     "maxlen": 14, 
                     "type": "string"
@@ -94,7 +94,7 @@ Unknown device:
                 "desc": "rgbhsv", 
                 "id": 6, 
                 "mode": "rw", 
-                "name": "?????", 
+                "name": "\u60c5\u666f\u6a21\u5f0f\u6570", 
                 "property": {
                     "maxlen": 14, 
                     "type": "string"
@@ -106,7 +106,7 @@ Unknown device:
                 "desc": "", 
                 "id": 7, 
                 "mode": "rw", 
-                "name": "????", 
+                "name": "\u67d4\u5149\u60c5\u666f", 
                 "property": {
                     "maxlen": 14, 
                     "type": "string"
@@ -118,7 +118,7 @@ Unknown device:
                 "desc": "", 
                 "id": 8, 
                 "mode": "rw", 
-                "name": "????", 
+                "name": "\u7f24\u7eb7\u60c5\u666f", 
                 "property": {
                     "maxlen": 44, 
                     "type": "string"
@@ -130,7 +130,7 @@ Unknown device:
                 "desc": "", 
                 "id": 9, 
                 "mode": "rw", 
-                "name": "????", 
+                "name": "\u70ab\u5f69\u60c5\u666f", 
                 "property": {
                     "maxlen": 14, 
                     "type": "string"
@@ -142,7 +142,7 @@ Unknown device:
                 "desc": "", 
                 "id": 10, 
                 "mode": "rw", 
-                "name": "????", 
+                "name": "\u6591\u6593\u60c5\u666f", 
                 "property": {
                     "maxlen": 44, 
                     "type": "string"
@@ -151,6 +151,7 @@ Unknown device:
             }
         ]
     }
+
 
 ## SKYROKU SM-PW701U
 
