@@ -164,6 +164,8 @@ Unknown device:
 
 ## SKYROKU SM-PW701U
 
+https://fccid.io/2AJ5F-SM-PW701U/User-Manual/User-Manual-3200205
+
 Single Switch (110v and 220v):
 
     [
