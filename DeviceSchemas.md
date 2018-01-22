@@ -203,7 +203,9 @@ Single Switch (110v and 220v):
 
 ## Wuudi SM-S0301-US
 
-4 AC switches 1 USB switch (note usb switch controls 4 USB ports) - 110v:
+4 AC switches 1 USB switch (note usb switch controls 4 USB ports) - 110v
+
+Affiliate Link <a target="_blank" href="https://www.amazon.com/gp/product/B071ZGDDQG/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B071ZGDDQG&linkCode=as2&tag=homeautoma0c4-20&linkId=57ed76f146b98b2aae2f83556d3c0f0e">Jinvoo WiFi Smart Power Strip Surge Protector Plus 4 Outlet 4 USB Ports Charging Station,Works with Amazon Alexa</a><img src="//ir-na.amazon-adsystem.com/e/ir?t=homeautoma0c4-20&l=am2&o=1&a=B071ZGDDQG" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
 
     [
     {
