@@ -166,6 +166,8 @@ Unknown device:
 
 https://fccid.io/2AJ5F-SM-PW701U/User-Manual/User-Manual-3200205
 
+Affiliate link <a target="_blank" href="https://www.amazon.com/gp/product/B06XRX1Z7W/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B06XRX1Z7W&linkCode=as2&tag=homeautoma0c4-20&linkId=f501da1743ae2a0602fbb644e8b526a6">Smart Plug, SKYROKU 2 Pack SM-PW701U Wi-Fi Plug No Hub Required, Works with Alexa Echo Control Your Devices from Anywhere</a><img src="//ir-na.amazon-adsystem.com/e/ir?t=homeautoma0c4-20&l=am2&o=1&a=B06XRX1Z7W" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
+
 Single Switch (110v and 220v):
 
     [
