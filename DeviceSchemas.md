@@ -15,7 +15,7 @@ See https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md for instructi
 
 ## RGB Bulb
 
-Unknown device:
+'Expower' branded bulb. No obvious model number https://www.amazon.co.uk/Expower-Dimmable-Control-Smartphone-Equivalent/dp/B075Q9NHF2
 
     {
         "schema": [
