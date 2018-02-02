@@ -17,6 +17,8 @@ See https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md for instructi
 
 'Expower' branded bulb. No obvious model number https://www.amazon.co.uk/Expower-Dimmable-Control-Smartphone-Equivalent/dp/B075Q9NHF2
 
+See https://github.com/codetheweb/tuyapi/issues/5#issuecomment-361212775 for some thoughts on payload.
+
     {
         "schema": [
             {
