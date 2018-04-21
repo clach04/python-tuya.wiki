@@ -16,6 +16,81 @@ For non-Chinese readers, https://translate.google.com/ is great for determining 
 
 See https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md for instructions on how to get the schema for your device(s).
 
+## Geekbes Mini Smart Socket YM-SW-1 
+
+1 AC switch - AC110~240V AC (US grounded style plug shape)
+
+Affiliate Link <a target="_blank" href="https://www.amazon.com/gp/product/B074J723VJ/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B074J723VJ&linkCode=as2&tag=homeautoma0c4-20&linkId=a1eecc9cbe8a359fb491b12d1fe09cf3">Smart Plug WiFi Remote Control On App Hiwild Mini Socket Compatible with Alexa (Smart Wi-Fi Plug) (Smart Wi-Fi Plug)</a><img src="//ir-na.amazon-adsystem.com/e/ir?t=homeautoma0c4-20&l=am2&o=1&a=B074J723VJ" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
+
+    [
+    {
+    "mode": "rw",
+    "code": "switch_1",
+    "name": "????",
+    "property": {
+    "type": "bool"
+    },
+    "iconname": "icon-dp_power2",
+    "id": 1,
+    "type": "obj",
+    "desc": ""
+    },
+    {
+    "mode": "rw",
+    "code": "countdown",
+    "name": "???",
+    "property": {
+    "unit": "?",
+    "min": 0,
+    "max": 86400,
+    "scale": 0,
+    "step": 1,
+    "type": "value"
+    },
+    "iconname": "icon-dp_time2",
+    "id": 11,
+    "type": "obj",
+    "desc": "???????????????"
+    },
+    {
+    "mode": "rw",
+    "code": "randomTime",
+    "name": "????",
+    "property": {
+    "type": "string",
+    "maxlen": 255
+    },
+    "id": 101,
+    "type": "obj",
+    "desc": "?6????? #1??/#2??/#3#4????(min)/#5#6????(min),??42?"
+    },
+    {
+    "mode": "rw",
+    "code": "cycleTime",
+    "name": "????",
+    "property": {
+    "type": "string",
+    "maxlen": 255
+    },
+    "id": 102,
+    "type": "obj",
+    "desc": "?10????? #1??/#2??/#3#4????(min)/#5#6????(min)/#7#8????(min)/#9#10????(min)\n??:00(??)01(??)02(??)04(??)08(??)10(??)20(??)40(??)"
+    },
+    {
+    "mode": "rw",
+    "code": "normalTime",
+    "name": "????",
+    "property": {
+    "type": "string",
+    "maxlen": 255
+    },
+    "id": 103,
+    "type": "obj",
+    "desc": "?6????? #1??/#2??/#3#4????(min)/#5#6????(min),??42?"
+    }
+    ]
+
+
 ## RGB Bulb
 
 'Expower' branded bulb. No obvious model number https://www.amazon.co.uk/Expower-Dimmable-Control-Smartphone-Equivalent/dp/B075Q9NHF2
