@@ -1,6 +1,9 @@
 A collection of schemas showing different ids and parameter.
 
-If you add any entries, please pretty print the entries to be indented and sorted on key. E.g. in Python:
+If you add any entries please:
+
+1) Preserve alphabetical order of devices on this page
+2) Pretty print the entries to be indented and sorted on key. E.g. in Python:
 
     json.dumps(schema, indent=4, sort_keys=True)  # note probably will escape non-ascii characters
 
