@@ -283,6 +283,103 @@ Single Switch (110v and 220v):
     }
     ]
 
+## Teckin Wlan switch plug with power meter
+
+Amazon (germany) link <a target="_blank" href="https://www.amazon.de/gp/product/B07CDCYLQ6">TECKIN WLAN Smart Steckdose Intelligente Plug  Wifi  Amazon Alexa [Echo, Echo Dot] und Google Home 10A-2200W - 2 Packs</a>
+
+	[{
+		"mode": "rw",
+		"code": "switch_on",
+		"name": "开关",
+		"property": {
+			"type": "bool"
+		},
+		"iconname": "icon-dp_power3",
+		"id": 1,
+		"type": "obj",
+		"desc": ""
+	},
+	{
+		"mode": "rw",
+		"code": "countdown",
+		"name": "倒计时",
+		"property": {
+			"unit": "秒",
+			"min": 0,
+			"max": 86400,
+			"scale": 0,
+			"step": 1,
+			"type": "value"
+		},
+		"id": 2,
+		"type": "obj",
+		"passive": true,
+		"desc": ""
+	},
+	{
+		"mode": "ro",
+		"code": "add_ele",
+		"name": "增加电量",
+		"property": {
+			"unit": "度",
+			"min": 0,
+			"max": 500000,
+			"scale": 3,
+			"step": 100,
+			"type": "value"
+		},
+		"id": 3,
+		"type": "obj",
+		"desc": "上报的为放大100倍之后的值，即上报56，实际值为0.56度"
+	},
+	{
+		"mode": "ro",
+		"code": "cur_current",
+		"name": "当前电流",
+		"property": {
+			"unit": "mA",
+			"min": 0,
+			"max": 30000,
+			"scale": 0,
+			"step": 1,
+			"type": "value"
+		},
+		"id": 4,
+		"type": "obj",
+		"desc": ""
+	},
+	{
+		"mode": "ro",
+		"code": "cur_power",
+		"name": "当前功率",
+		"property": {
+			"unit": "W",
+			"min": 0,
+			"max": 50000,
+			"scale": 0,
+			"step": 1,
+			"type": "value"
+		},
+		"id": 5,
+		"type": "obj",
+		"desc": ""
+	},
+	{
+		"mode": "ro",
+		"code": "cur_voltage",
+		"name": "电压",
+		"property": {
+			"unit": "V",
+			"min": 0,
+			"max": 3000,
+			"scale": 0,
+			"step": 1,
+			"type": "value"
+		},
+		"id": 6,
+		"type": "obj",
+		"desc": ""
+	}]
 ## Wuudi SM-S0301-US
 
 4 AC switches 1 USB switch (note usb switch controls 4 USB ports) - 110v
