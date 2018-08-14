@@ -3,7 +3,7 @@ Welcome to the python-tuya wiki!
 Dumping ground for things related to devices and software:
 
   * Home Assistant support - see https://github.com/home-assistant/home-assistant/pull/11000
-  * Need to determine device id and key? Check out https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md which requires a dev key - NOTE this is significantly easier under Android.
+  * Need to determine device id and key? Check out https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md which requires a dev key or https://github.com/clach04/python-tuya/wiki/Setup - NOTE this is significantly easier under Android than iOS.
       * Also see https://github.com/Marcus-L/m4rcus.TuyaCore#retrieving-tuya-plug-id-and-localkey-values and using adb to trace "Tuya Smart Life".
       * The Tuya Smart Life app v2.8.1 download old version (https://www.apkmonk.com/app/com.tuya.smartlife/#previous) rather than the play store (https://play.google.com/store/apps/details?id=com.tuya.smartlife&hl=en_US). Play store version does not expose the localKey without rooting the device
       * The Jinvoo Smart app v1.0.3 download old version (https://github.com/clach04/python-tuya/wiki/bin/Jinvoo%20Smart%201.0.3.apk) rather than Play store version (https://play.google.com/store/apps/details?id=com.xenon.jinvoo) can also be traced with adb (or logcat tools like https://play.google.com/store/apps/details?id=rs.pedjaapps.alogcatroot.app on device) but the search string to look for is `D/Business ggg`.
