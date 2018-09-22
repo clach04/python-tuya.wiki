@@ -67,11 +67,29 @@ From https://github.com/codetheweb/tuyapi/issues/5#issuecomment-352932467
 
 If you have a rooted Android phone, you can retrieve the settings from the app (Smart Life) data storage. The keys/configured devices are located at ~~/data/data/com.tuya.smartlife/shared_prefs/dev_data_storage.xml~~
 
+~~There's a string in there (the only data) called "tuya_data". You need to html entity decode the string and it contains a JSON string (yes, this is slightly ridiculous). Inside the JSON string are the keys.~~
+
 Note that this has changed in the latest version of the app. The data is now stored in the same directory but the file is called preferences_global_key\<someid\>.xml.
 
-TIP: Look for the file with the largest size. The actual data can be found in <map><string> node
+TIP: Look for the file with the largest size. The actual data can be found in \<map\>\<string\>. Something akin to a small script to parse it in node js:
 
-There's a string in there (the only data) called "tuya_data". You need to html entity decode the string and it contains a JSON string (yes, this is slightly ridiculous). Inside the JSON string are the keys.
+```javascript
+const fs = require('fs');
+const path = require('path');
+const xml2js = require('xml2js');
+
+
+const data = fs.readFileSync(path.join(__dirname, process.argv[2]), {encoding: 'UTF-8'});
+
+xml2js.parseString(data, function (err, result) {
+    console.dir(result.map.string);
+});
+```
+
+```bash
+node decode.js preferences_global_key\<someid\>.xml
+```
+
 
 #### Jinvoo Smart App
 
