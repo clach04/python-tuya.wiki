@@ -73,7 +73,7 @@ Note that this has changed in the latest version of the app. The data is now sto
 
 TIP: Look for the file with the largest size. The actual data can be found in \<map\>\<string\>. Something akin to a small script to parse it in node js:
 
-```javascript
+```
 const fs = require('fs');
 const path = require('path');
 const xml2js = require('xml2js');
@@ -90,6 +90,7 @@ xml2js.parseString(data, function (err, result) {
 node decode.js preferences_global_key\<someid\>.xml
 ```
 
+A more detailed script to decode and write to a separate devices.json file can be found [here](https://gist.github.com/udnaan/b3947a0dadf23bfd47ad54dd02e0ccef)
 
 #### Jinvoo Smart App
 
