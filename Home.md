@@ -59,7 +59,8 @@ NOTE dps.6 looks like a timer BUT it does not respond, setting to a value (when 
 
 For thermostat devices like BECA BHT-6000GCLW, the status json content looks like:
 
-{"devId": "DEVICE_ID", "dps": {"1":true,"3":41,"2":39,"5":false,"4":"1","6":false,"102":0,"103":"1","104":true}}
+`{"devId": "DEVICE_ID", "dps": {"1":true,"3":41,"2":39,"5":false,"4":"1","6":false,"102":0,"103":"1","104":true}}`
+
 dps.1 is the screen display light (true or false)
 dps.2 is the set point of thermostat in decimal from 10 to 70 (example: for 20,5 °C, we have to put 41)
 dps.3 is the temperature in decimal measured by the thermostat with the same principle (example: for 25 °C, we have 50 return in this value)
