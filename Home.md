@@ -67,4 +67,7 @@ dps.2 is the set point of thermostat in decimal from 10 to 70 (example: for 20,5
 
 dps.3 is the temperature in decimal measured by the thermostat with the same principle (example: for 25 °C, we have 50 return in this value)
 
+dps.4 is operational mode: 0 = auto (schedule) 1 = manual
+
+
 For others, we have to investigate ;-)
