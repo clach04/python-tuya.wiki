@@ -69,5 +69,18 @@ dps.3 is the temperature in decimal measured by the thermostat with the same pri
 
 dps.4 is operational mode: 0 = auto (schedule) 1 = manual
 
+dps.5 - eco mode --> true = activated - false = deactivated
+
+dps.6 - lock settings --> true = acivated - false = deactivated
+
+Note: I have two devices, the difference is that in one of those i've disabled the external sensor (Sensor Types = In)
+in following dps first value is from the device with external sensor disabled, second is from factory settings
+
+dps.102  27 - 0
+
+dps.103 '0' - '1'
+
+dps.104 'false' - 'true'
+ 
 
 For others, we have to investigate ;-)
