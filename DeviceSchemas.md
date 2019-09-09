@@ -660,7 +660,154 @@ Amazon (germany) link <a target="_blank" href="https://www.amazon.de/gp/product/
 		"desc": ""
 	}]
 
-## Utorch E27 WiFi Smart LED Bulb SKU 438150501
+## Utorch 9W E27 WiFi Smart LED Bulb
+
+2.4GHz WiFi Color/Temp Smart Bulb
+
+https://www.gearbest.com/smart-bulbs/pp_009660355322.html?wid=1433363
+```
+[
+    {
+        "mode":"rw",
+        "code":"led_switch",
+        "name":"开关",
+        "property": {
+            "type":"bool"
+        },
+        "iconname":"icon-dp_power2",
+        "id":1,
+        "type":"obj",
+        "desc":""
+    },
+    {
+        "mode":"rw",
+        "code":"work_mode",
+        "name":"模式",
+        "property": {
+            "range": ["white","colour","scene","scene_1","scene_2","scene_3","scene_4"],
+            "type":"enum"
+        },
+        "iconname":"icon-dp_mode",
+        "id":2,
+        "type":"obj",
+        "desc":"white：白光模式；colour：彩光模式；scene：场景模式；scene1-4:不同场景模式切换；可根据产品实际功能更改。"
+    },
+    {
+        "mode":"rw",
+        "code":"bright_value",
+        "name":"亮度",
+        "property": {
+            "unit":"",
+            "min":25,
+            "max":255,
+            "scale":0,
+            "step":1,
+            "type":"value"
+        },
+        "iconname":"icon-dp_light",
+        "id":3,
+        "type":"obj",
+        "desc":""
+    },
+    {
+        "mode":"rw",
+        "code":"temp_value",
+        "name":"冷暖",
+        "property": {
+            "unit":"",
+            "min":0,
+            "max":255,
+            "scale":0,
+            "step":1,
+            "type":"value"
+        },
+        "iconname":"icon-dp_sun",
+        "id":4,
+        "type":"obj",
+        "desc":""
+    },
+    {
+        "mode":"rw",
+        "code":"colour_data",
+        "name":"彩光模式数",
+        "property": {
+            "type":"string",
+            "maxlen":255
+        },
+        "iconname":"icon-dp_light2",
+        "id":5,
+        "type":"obj",
+        "desc":""
+    },
+    {
+        "mode":"rw",
+        "code":"scene_data",
+        "name":"情景模式数",
+        "property": {
+            "type":"string",
+            "maxlen":255
+        },
+        "iconname":"icon-dp_direction",
+        "id":6,
+        "type":"obj",
+        "desc":""
+    },
+    {
+        "mode":"rw",
+        "code":"flash_scene_1",
+        "name":"柔光模式",
+        "property": {
+            "type":"string",
+            "maxlen":255
+        },
+        "iconname":"icon-dp_flower",
+        "id":7,
+        "type":"obj",
+        "desc":""
+    },
+    {
+        "mode":"rw",
+        "code":"flash_scene_2",
+        "name":"缤纷模式",
+        "property": {
+            "type":"string",
+            "maxlen":255
+        },
+        "iconname":"icon-dp_dust",
+        "id":8,
+        "type":"obj",
+        "desc":""
+    },
+    {
+        "mode":"rw",
+        "code":"flash_scene_3",
+        "name":"炫彩模式",
+        "property": {
+            "type":"string",
+            "maxlen":255
+        },
+        "iconname":"icon-dp_puzzle",
+        "id":9,
+        "type":"obj",
+        "desc":""
+    },
+    {
+        "mode":"rw",
+        "code":"flash_scene_4",
+        "name":"斑斓模式",
+        "property": {
+            "type":"string",
+            "maxlen":255
+        },
+        "iconname":"icon-dp_smile",
+        "id":10,
+        "type":"obj",
+        "desc":""
+    }
+]
+```
+
+## Utorch 8W E27 WiFi Smart LED Bulb SKU 438150501
 
 2.4GHz WiFi Color/Temp Smart Bulb
 
