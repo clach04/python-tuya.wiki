@@ -14,7 +14,7 @@ or:
 
 For non-Chinese readers, https://translate.google.com/ is great for determining what some items are.
 
-See https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP.md for instructions on how to get the schema for your device(s).
+See https://github.com/codetheweb/tuyapi/blob/master/docs/SETUP_DEPRECATED.md for instructions on how to get the schema for your device(s).
 
 ## Alfawise V8S PRO E30B Robot Vacuum Cleaner
 
