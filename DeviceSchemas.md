@@ -660,6 +660,94 @@ Amazon (germany) link <a target="_blank" href="https://www.amazon.de/gp/product/
 		"desc": ""
 	}]
 
+## Utorch E27 WiFi Smart LED Bulb SKU 438150501
+
+2.4GHz WiFi Color/Temp Smart Bulb
+
+https://www.gearbest.com/smart-bulbs/pp_009552781601.html
+```
+[
+    {
+        "mode": "rw",
+        "code": "switch_led",
+        "name": "开关",
+        "property": {
+            "type": "bool"
+        },
+        "id": 20,
+        "type": "obj",
+        "desc": ""
+    },
+    {
+        "mode": "rw",
+        "code": "work_mode",
+        "name": "模式",
+        "property": {
+            "range": ["white","colour","scene","music"],
+            "type": "enum"
+        },
+        "id": 21,
+        "type": "obj",
+        "desc": ""
+    },
+    {
+        "mode": "rw",
+        "code": "bright_value",
+        "name": "亮度值",
+        "property": {
+            "unit": "",
+            "min": 10,
+            "max": 1000,
+            "scale": 0,
+            "step": 1,
+            "type": "value"
+        },
+        "id": 22,
+        "type": "obj",
+        "desc": ""
+    },
+    {
+        "mode": "rw",
+        "code": "temp_value",
+        "name": "冷暖值",
+        "property": {
+            "unit": "",
+            "min": 0,
+            "max": 1000,
+            "scale": 0,
+            "step": 1,
+            "type": "value"
+        },
+        "id": 23,
+        "type": "obj",
+        "desc": ""
+    },
+    {
+        "mode": "rw",
+        "code": "colour_data",
+        "name": "彩光",
+        "property": {
+            "type": "string",
+            "maxlen": 255
+        },
+        "id": 24,
+        "type": "obj",
+        "desc": ""
+    },
+    {
+        "mode": "rw",
+        "code": "scene_data",
+        "name": "场景",
+        "property": {
+            "type": "string",
+            "maxlen": 255
+        },
+        "id": 25,
+        "type": "obj",
+        "desc": ""
+    }
+]
+```
 ## Wuudi SM-S0301-US
 
 4 AC switches 1 USB switch (note usb switch controls 4 USB ports) - 110v
