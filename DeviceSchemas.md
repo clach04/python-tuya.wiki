@@ -210,6 +210,65 @@ Affiliate Link <a target="_blank" href="https://www.amazon.com/gp/product/B074J7
     ]
 
 
+## Kogan SmarterHome™ 1.7L Glass Smart Kettle
+
+https://www.kogan.com/au/buy/kogan-smarterhome-17l-smart-glass-kettle/
+
+```json
+[
+	{
+		"mode":"rw",
+		"code":"Power",
+		"name":"烧开",
+		"property":{
+			"type":"bool"
+		},
+		"iconname":"icon-dp_power",
+		"id":1,
+		"type":"obj",
+		"desc":""
+	},
+	{
+		"mode":"ro",
+		"code":"tempcurrent",
+		"name":"Current Temeperature",
+		"property":{
+			"unit":"℃",
+			"min":0,
+			"max":100,
+			"scale":0,
+			"step":1,
+			"type":"value"
+		},
+		"iconname":"icon-dp_light2",
+		"id":5,
+		"type":"obj",
+		"desc":""
+	},
+	{
+		"mode":"rw",
+		"code":"cancel",
+		"name":"取消",
+		"property":{"type":"bool"},
+		"id":101,
+		"type":"obj",
+		"desc":""
+	},
+	{
+		"mode":"rw",
+		"code":"tem",
+		"name":"保温",
+		"property":{
+			"range":["40","50","60","80","90","currenttemp"],
+			"type":"enum"
+		},
+		"id":102,
+		"type":"obj",
+		"desc":"单位℃"
+	}
+]
+```
+
 ## RGB Bulb
 
 'Expower' branded bulb. No obvious model number https://www.amazon.co.uk/Expower-Dimmable-Control-Smartphone-Equivalent/dp/B075Q9NHF2
